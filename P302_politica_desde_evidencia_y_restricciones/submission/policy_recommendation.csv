@@ -1,0 +1,2 @@
+policy_id,policy,grade_1_slots,grade_2_slots,grade_3_slots,total_value,value_gap_vs_best,alternative_policy_id,alternative_total_value,rationale,tradeoff
+P1,solo_mayor_beneficio,8,24,8,5520,0,P2,5360,Valor total 5520 con 40 cupos y al menos 8 por grado,P2 vale 5360 y tiene una brecha de 12 cupos frente a 16

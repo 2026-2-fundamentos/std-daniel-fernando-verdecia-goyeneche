@@ -1,0 +1,94 @@
+{
+  "summary": {
+    "files_checked": 5,
+    "valid_files": 1,
+    "invalid_files": 4
+  },
+  "files": [
+    {
+      "file": "invalid_date.csv",
+      "valid": false,
+      "row_count": 2,
+      "error_count": 1,
+      "errors_by_type": {
+        "invalid_date": 1
+      },
+      "errors": [
+        {
+          "type": "invalid_date",
+          "line": 2,
+          "value": "not-a-date"
+        }
+      ]
+    },
+    {
+      "file": "invalid_duplicate_key.csv",
+      "valid": false,
+      "row_count": 2,
+      "error_count": 1,
+      "errors_by_type": {
+        "duplicate_key": 1
+      },
+      "errors": [
+        {
+          "type": "duplicate_key",
+          "line": 3,
+          "first_line": 2,
+          "key": {
+            "factory_id": 1,
+            "machine_id": 1,
+            "factory_date": "2019-10-31"
+          }
+        }
+      ]
+    },
+    {
+      "file": "invalid_negative_production.csv",
+      "valid": false,
+      "row_count": 2,
+      "error_count": 1,
+      "errors_by_type": {
+        "negative_production": 1
+      },
+      "errors": [
+        {
+          "type": "negative_production",
+          "line": 2,
+          "value": -1
+        }
+      ]
+    },
+    {
+      "file": "invalid_schema.csv",
+      "valid": false,
+      "row_count": 0,
+      "error_count": 1,
+      "errors_by_type": {
+        "missing_columns": 1
+      },
+      "errors": [
+        {
+          "type": "missing_columns",
+          "columns": [
+            "factory_date"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "machine_throughput_export.csv",
+      "valid": true,
+      "row_count": 18350,
+      "error_count": 0,
+      "errors_by_type": {},
+      "errors": [],
+      "stats": {
+        "factories": 5,
+        "machines": 10,
+        "date_min": "2019-10-31",
+        "date_max": "2020-10-31",
+        "total_units_produced": 80021922
+      }
+    }
+  ]
+}

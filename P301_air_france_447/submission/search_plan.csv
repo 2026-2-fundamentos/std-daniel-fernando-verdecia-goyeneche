@@ -1,0 +1,13 @@
+round_id,status,cell_id,x_km,y_km,units,prior_probability,probability_before_round,detection_probability,success_probability
+1,executed_assumed,C03,0,20,1,0.12,0.12,0.8,0.096
+1,executed_assumed,C08,0,10,1,0.12,0.12,0.8,0.096
+1,executed_assumed,C13,0,0,1,0.1,0.1,0.8,0.08
+1,executed_assumed,C02,-10,20,1,0.06,0.06,0.8,0.048
+1,executed_assumed,C12,-10,0,1,0.04,0.04,0.8,0.032
+1,executed_assumed,C14,10,0,1,0.08,0.08,0.4,0.032
+2,proposed,C07,-10,10,1,0.03,0.048701,0.8,0.038961
+2,proposed,C09,10,10,1,0.06,0.097403,0.4,0.038961
+2,proposed,C17,-10,-10,1,0.03,0.048701,0.8,0.038961
+2,proposed,C19,10,-10,1,0.06,0.097403,0.4,0.038961
+2,proposed,C23,0,-20,1,0.03,0.048701,0.8,0.038961
+2,proposed,C03,0,20,1,0.12,0.038961,0.8,0.031169

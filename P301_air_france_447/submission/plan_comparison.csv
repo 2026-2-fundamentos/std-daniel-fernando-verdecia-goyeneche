@@ -1,0 +1,4 @@
+plan,round_id,cells,units,success_probability,difference_vs_recommended
+bayes_actualizado,2,"C03 x1, C07 x1, C09 x1, C17 x1, C19 x1, C23 x1",6,0.225974,0.0
+mayor_probabilidad_posterior,2,"C04 x1, C07 x1, C09 x1, C14 x1, C15 x1, C19 x1",6,0.193506,-0.032468
+repetir_ronda_anterior,2,"C02 x1, C03 x1, C08 x1, C12 x1, C13 x1, C14 x1",6,0.145455,-0.080519

@@ -1,0 +1,9 @@
+situation,action,decided_by
+Alcance del modelo,Propone la asignación de unidades; no decide suspender ni ampliar la operación,Coordinador de búsqueda
+Antes de ejecutar,"Aprobar el plan de la ronda 2: C03 x1, C07 x1, C09 x1, C17 x1, C19 x1, C23 x1",Coordinador de búsqueda
+Hallazgo,Detener la búsqueda y no asignar mas unidades,Coordinador de búsqueda
+Ronda 2 sin exito,"Actualizar probabilidades; plan provisional siguiente: C06 x1, C08 x1, C11 x1, C13 x1, C14 x1, C15 x1","Analista propone, coordinador aprueba"
+Ronda no ejecutada,No actualizar probabilidades,Analista
+Ejecución parcial,Actualizar solo con las unidades realmente ejecutadas y recalcular,Analista
+Celda inaccesible,"Excluirla de la asignación, conservar su probabilidad y recalcular","Analista propone, coordinador aprueba"
+Nueva evidencia,Revisar probabilidades previas o de detección y recalcular antes de ejecutar,"Analista propone, coordinador aprueba"

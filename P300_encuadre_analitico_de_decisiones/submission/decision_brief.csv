@@ -1,0 +1,2 @@
+policy_id,recommended_action,contacts,expected_conversions,total_contact_cost,expected_net_value,high_contact_share,runner_up_policy_id,advantage_over_runner_up,break_even_conversion,excluded_policies,rationale,main_risk
+P2,ampliar_a_probabilidad_media,1000,115.0,3000,17700.0,0.32,P1,60.0,0.11467,P3,Mayor valor neto esperado entre las politicas que cumplen capacidad y exposicion,"Si la conversion cae por debajo de 11.47%, P1 es preferible"

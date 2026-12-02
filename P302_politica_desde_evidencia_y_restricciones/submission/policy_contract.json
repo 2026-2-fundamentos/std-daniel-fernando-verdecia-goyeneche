@@ -1,0 +1,21 @@
+{
+  "policy_id": "P1",
+  "policy": "solo_mayor_beneficio",
+  "decision_owner": "Coordinación académica",
+  "decision_cadence": "Una vez por periodo académico",
+  "execution_mode": "El análisis propone y la coordinación aprueba",
+  "objective": "Maximizar el valor total de los cupos asignados",
+  "allocation": {
+    "grade_1": 8,
+    "grade_2": 24,
+    "grade_3": 8
+  },
+  "constraints": {
+    "total_slots": 40,
+    "min_slots_per_grade": 8
+  },
+  "safeguard": "Ningún grado recibe menos del mínimo y se reporta la brecha de cupos entre grados",
+  "exception_rule": "Si cambia el total de cupos o la demanda de un grado no alcanza lo asignado, recalcular antes de asignar",
+  "review_trigger": "Cambio en cupos, valores por grado o mínimo, o cupos sin usar",
+  "outcome_metric": "Valor total realizado y proporción de cupos usados por grado"
+}
